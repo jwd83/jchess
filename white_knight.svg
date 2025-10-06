@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Knight base -->
+  <path d="M22 85 L78 85 L75 70 L25 70 Z" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Knight body/neck -->
+  <path d="M25 70 L35 70 L40 45 L45 20 L55 18 L65 25 L68 35 L65 45 L70 60 L75 70" 
+        fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Horse head -->
+  <path d="M45 20 Q35 15 30 25 Q28 35 35 40 Q45 38 50 30 Q55 25 55 18" 
+        fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Ear -->
+  <path d="M35 20 L32 15 L37 18" fill="#f0f0f0" stroke="#000" stroke-width="1"/>
+  
+  <!-- Eye -->
+  <circle cx="38" cy="25" r="1.5" fill="#000"/>
+  
+  <!-- Nostril -->
+  <circle cx="32" cy="32" r="1" fill="#000"/>
+  
+  <!-- Mane -->
+  <path d="M45 18 Q48 12 52 15 Q55 20 50 25" fill="#f0f0f0" stroke="#000" stroke-width="1"/>
+  
+  <!-- Bridle detail -->
+  <path d="M42 28 Q47 30 45 35" fill="none" stroke="#000" stroke-width="1"/>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pawn base -->
+  <path d="M25 85 L75 85 L70 75 L30 75 Z" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Pawn neck -->
+  <rect x="42" y="55" width="16" height="20" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Pawn collar -->
+  <ellipse cx="50" cy="55" rx="12" ry="4" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Pawn body -->
+  <path d="M38 55 L62 55 L60 35 L40 35 Z" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Pawn head -->
+  <circle cx="50" cy="30" r="12" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+  
+  <!-- Small decorative element -->
+  <circle cx="50" cy="30" r="2" fill="#000"/>
+</svg>

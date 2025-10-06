@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bishop base -->
+  <path d="M22 85 L78 85 L75 70 L25 70 Z" fill="#303030" stroke="#fff" stroke-width="1.5"/>
+  
+  <!-- Bishop body -->
+  <path d="M25 70 L75 70 L65 35 L35 35 Z" fill="#303030" stroke="#fff" stroke-width="1.5"/>
+  
+  <!-- Bishop head -->
+  <ellipse cx="50" cy="30" rx="15" ry="12" fill="#303030" stroke="#fff" stroke-width="1.5"/>
+  
+  <!-- Miter -->
+  <path d="M40 25 Q50 15 60 25 Q50 20 40 25" fill="#303030" stroke="#fff" stroke-width="1.5"/>
+  
+  <!-- Cross on top -->
+  <path d="M48 18 L52 18 M50 16 L50 20" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Diagonal slash -->
+  <path d="M40 55 L60 40" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Decorative dot -->
+  <circle cx="50" cy="47" r="1.5" fill="#fff"/>
+</svg>
